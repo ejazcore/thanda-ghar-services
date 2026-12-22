@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Thanda Ghar Services</title><meta name="description" content="Book a visit">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--bg:#0B1220;--surface:#121C2E;--ink:#F2F6FC;--muted:#9FB0C6;--accent:#38BDF8;--accent2:#2563EB;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.65;overflow-x:clip}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0}.logo{font-family:'Sora',sans-serif;font-size:25px;font-weight:800}.logo span{color:var(--accent)}
+.links{display:flex;gap:24px;color:var(--muted);font-weight:700}.links a:hover,.links a.active{color:var(--accent)}@media(max-width:820px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06121F;padding:14px 24px;border-radius:14px;font-weight:800;border:0;cursor:pointer;transition:.25s;box-shadow:0 12px 28px rgba(0,0,0,.16)}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hero{padding:70px 0 50px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:42px}}
+.tag{display:inline-block;background:rgba(56,189,248,.14);color:var(--accent);padding:7px 14px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.04em}
+h1{font-family:'Sora',sans-serif;font-size:clamp(42px,7vw,78px);line-height:1.02;margin:18px 0}h1 em{color:var(--accent);font-style:normal}
+.lead{font-size:19px;color:var(--muted);max-width:640px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-weight:700}.trust b{color:var(--ink);font-family:'Sora',sans-serif;font-size:22px;display:block}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.collage img{border-radius:24px;height:250px;width:100%;object-fit:cover}.collage img:first-child{grid-column:1/-1;height:320px}
+@media(max-width:560px){.collage img{height:170px}.collage img:first-child{height:230px}}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:16px 0;color:var(--muted);font-family:'Sora',sans-serif;font-weight:700}
+.marquee div{display:inline-block;animation:marq 26s linear infinite}.marquee span{margin-right:36px}.marquee b{color:var(--accent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:58px 0}h2{font-family:'Sora',sans-serif;font-size:clamp(32px,5vw,54px);line-height:1.08;margin-bottom:12px}.sub{color:var(--muted);max-width:700px;margin-bottom:30px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:.3s}.card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.card img{height:190px;width:100%;object-fit:cover}.card .body{padding:24px}.card p,.why p,details p,.step p{color:var(--muted)}
+.card a{display:inline-block;margin-top:14px;color:var(--accent);font-weight:800}
+.pack,.why,.step{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;transition:.3s}.pack:hover,.why:hover{transform:translateY(-5px)}
+.pack span{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.pack strong{display:block;font-family:'Sora',sans-serif;font-size:40px;margin:8px 0}
+.pack ul{list-style:none;padding:0;margin:14px 0 24px;color:var(--muted)}.pack li{padding:8px 0;border-bottom:1px solid var(--line)}.pack li::before{content:'✓ ';color:var(--accent);font-weight:900}
+.pack.hot{border:2px solid var(--accent);position:relative}.pack.hot::after{content:'MOST BOOKED';position:absolute;top:16px;right:16px;background:var(--accent);color:#06121F;font-size:11px;font-weight:900;padding:5px 10px;border-radius:999px}
+.step b{font-family:'Sora',sans-serif;font-size:42px;color:var(--accent);display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}@media(max-width:820px){.split{grid-template-columns:1fr}}
+.split img{border-radius:28px;height:460px;width:100%;object-fit:cover}
+.areas{display:flex;flex-wrap:wrap;gap:10px}.areas span{border:1px solid var(--line);background:var(--surface);padding:10px 16px;border-radius:999px;font-weight:700;transition:.2s}.areas span:hover{border-color:var(--accent);color:var(--accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:12px}summary{font-weight:800;cursor:pointer;font-size:17px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:780px}@media(max-width:640px){form{grid-template-columns:1fr}}
+input,select,textarea{width:100%;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}textarea{grid-column:1/-1}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.banner{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06121F;border-radius:30px;padding:44px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.banner h2{margin:0}.banner .btn{background:#0B1220;color:#FFFFFF}
+footer{border-top:1px solid var(--line);padding:40px 0 96px;color:var(--muted)}.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px}footer b{color:var(--ink);display:block;margin-bottom:10px}footer a{display:block;padding:4px 0}
+.float{position:fixed;right:16px;bottom:16px;z-index:60;animation:pulse 2.2s infinite}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.22,1,.36,1)}.reveal.in{opacity:1;transform:none}
+.pagehero{padding:64px 0 20px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.gallery img{border-radius:22px;height:260px;width:100%;object-fit:cover;transition:.35s}.gallery img:hover{transform:scale(1.02)}
+</style></head><body>
+<header><div class="wrap"><nav><a class="logo" href="index.html">Thanda<span>Ghar</span></a><div class="links"><a href='index.html' class=''>Home</a><a href='services.html' class=''>Services</a><a href='packages.html' class=''>Packages</a><a href='about.html' class=''>About</a><a href='contact.html' class='active'>Contact</a></div>
+<a class="btn" href="https://wa.me/923205025878">WhatsApp</a></nav></div></header>
+<main class="wrap"><section class="pagehero"><span class="tag">Contact & Booking</span><h1>Book your <em>visit.</em></h1><p class="lead">Fill this short form — it opens WhatsApp with your booking ready to send. Or call us directly.</p>
+<div class="cta"><a class="btn" href="https://wa.me/923205025878">WhatsApp Us</a><a class="btn ghost" href="tel:+923205025878">Call Now</a></div></section>
+<section><form onsubmit="event.preventDefault();var m='Assalam-o-Alaikum, mera naam '+document.getElementById('n').value+' hai. Mujhe '+document.getElementById('s').value+' chahiye. Area: '+document.getElementById('a').value+'. Din: '+document.getElementById('d').value+'. '+document.getElementById('m').value;window.open('https://wa.me/923205025878?text='+encodeURIComponent(m),'_blank')">
+<input id="n" placeholder="Your name" required><input id="a" placeholder="Your area / sector" required>
+<select id="s"><option>General Pest Control</option><option>Termite Treatment</option><option>AC Service</option><option>AC Gas Refill</option><option>AC Repair</option><option>AC Installation</option></select><input id="d" placeholder="Preferred day (e.g. tomorrow)" required>
+<textarea id="m" rows="4" placeholder="Anything we should know? House size, problem details..."></textarea>
+<button class="btn" type="submit">Send Booking on WhatsApp</button></form></section>
+<section><h2 class="reveal">Areas We Serve</h2><div class="areas reveal"><span>F-6</span><span>F-7</span><span>F-8</span><span>F-10</span><span>F-11</span><span>G-9</span><span>G-10</span><span>G-11</span><span>G-13</span><span>I-8</span><span>I-10</span><span>Bahria Town</span><span>DHA</span><span>Rawalpindi</span></div></section>
+<section><h2 class="reveal">Common Questions</h2><details class='reveal'><summary>Is pest control safe for children and pets?</summary><p>Yes. Gel treatment is safe, and spray areas should stay dry for 2 to 3 hours before children and pets return.</p></details><details class='reveal'><summary>How long does AC service take?</summary><p>One AC service takes about 45 to 60 minutes.</p></details><details class='reveal'><summary>Do you give any guarantee?</summary><p>Pest control and termite packages include a follow-up visit if the problem returns within the package period.</p></details><details class='reveal'><summary>When do I pay?</summary><p>After the work is complete and checked. Cash and bank transfer both accepted.</p></details></section></main>
+<div class="wrap"><footer><div class="fgrid">
+<div><b>Thanda Ghar Services</b>Pest Control & AC Services<br>Islamabad & Rawalpindi</div>
+<div><b>Pages</b><a href="services.html">Services</a><a href="packages.html">Packages</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div><b>Services</b><a href="services.html">General Pest Control</a><a href="services.html">Termite Treatment</a><a href="services.html">AC Service</a><a href="services.html">AC Gas Refill</a></div>
+<div><b>Book a Visit</b><a href="https://wa.me/923205025878">WhatsApp Booking</a><a href="tel:+923205025878">Call Now</a><a href="contact.html">Booking Form</a></div>
+</div><p style="margin-top:28px">© Thanda Ghar Services · Pest Control & AC Services</p></footer></div>
+<a class="btn float" href="https://wa.me/923205025878">WhatsApp Booking</a><script>
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+</script></body></html>
